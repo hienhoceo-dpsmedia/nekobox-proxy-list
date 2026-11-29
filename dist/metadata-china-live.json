@@ -9,12 +9,12 @@
   ],
   "total": 8,
   "protocolCounts": {
-    "http": 2,
+    "http": 4,
     "https": 0,
     "socks4": 0,
-    "socks5": 6
+    "socks5": 4
   },
-  "updatedAt": "2026-11-28T21:39:26.078Z",
+  "updatedAt": "2026-11-29T02:38:03.845Z",
   "liveOnly": true,
   "probeUrl": "https://example.com/",
   "probeTimeoutMs": 5000,
