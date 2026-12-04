@@ -9,10 +9,10 @@
   ],
   "total": 2687,
   "protocolCounts": {
-    "http": 764,
-    "https": 322,
-    "socks4": 163,
-    "socks5": 1438
+    "http": 778,
+    "https": 309,
+    "socks4": 160,
+    "socks5": 1440
   },
-  "updatedAt": "2026-12-04T08:11:28.708Z"
+  "updatedAt": "2026-12-04T17:06:59.125Z"
 }
