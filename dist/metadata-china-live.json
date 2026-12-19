@@ -14,7 +14,7 @@
     "socks4": 0,
     "socks5": 9
   },
-  "updatedAt": "2026-12-19T07:30:29.817Z",
+  "updatedAt": "2026-12-19T13:33:20.056Z",
   "liveOnly": true,
   "probeUrl": "https://example.com/",
   "probeTimeoutMs": 5000,
