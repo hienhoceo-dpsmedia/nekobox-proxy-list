@@ -7,12 +7,12 @@
     "socks4",
     "socks5"
   ],
-  "total": 3067,
+  "total": 3075,
   "protocolCounts": {
-    "http": 777,
-    "https": 262,
-    "socks4": 154,
-    "socks5": 1874
+    "http": 832,
+    "https": 218,
+    "socks4": 144,
+    "socks5": 1881
   },
-  "updatedAt": "2026-12-23T17:44:50.617Z"
+  "updatedAt": "2026-12-23T22:16:34.317Z"
 }
