@@ -7,14 +7,14 @@
     "socks4",
     "socks5"
   ],
-  "total": 13,
+  "total": 8,
   "protocolCounts": {
-    "http": 4,
+    "http": 1,
     "https": 0,
     "socks4": 0,
-    "socks5": 9
+    "socks5": 7
   },
-  "updatedAt": "2026-12-25T08:39:29.264Z",
+  "updatedAt": "2026-12-25T15:58:57.463Z",
   "liveOnly": true,
   "probeUrl": "https://example.com/",
   "probeTimeoutMs": 5000,
